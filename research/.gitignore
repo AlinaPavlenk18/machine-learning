@@ -1,0 +1,8 @@
+data/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+.pytest_cache/
+vanishing_gradients_colab.ipynb
+results/*.csv
+!results/*_quick.csv

@@ -1,0 +1,10 @@
+numpy
+torch
+torchvision
+matplotlib
+pandas
+pytest
+jupyter
+ipykernel
+nbformat
+nbconvert
